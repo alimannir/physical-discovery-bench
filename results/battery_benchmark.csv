@@ -1,0 +1,9 @@
+regime,source,cell_id,n_eval_cycles,baseline,voltage_rmse_v,temp_rmse_c,combined_loss,discovered_status
+late_life_b0005,nasa_pcoe,B0005,69,1. Standard SysID (H0_ecm),0.20855498616963947,2.5727782435679774,8.440799048821965,—
+late_life_b0005,nasa_pcoe,B0005,69,2. Pure ML (MLP),2.4773816257950325,34.26433443159847,100.56531561742868,—
+late_life_b0005,nasa_pcoe,B0005,69,3. H0_ecm + MLP (SysID + Residual),0.7851915105294188,4.522428397578583,31.488953980479547,—
+late_life_b0005,nasa_pcoe,B0005,69,4. Discovery Engine (ECM + Rules + Bounded Res),0.18706331652234096,2.007341912112654,7.549546371098799,promoted -> H2_sei_degradation
+zero_shot_unseen_cell,nasa_pcoe,B0006,42,1. Standard SysID (H0_ecm),0.22768307492114073,2.4024429671669205,9.186199715959571,—
+zero_shot_unseen_cell,nasa_pcoe,B0006,42,2. Pure ML (MLP),1.7115287595941988,22.88110280193088,69.4104842817497,—
+zero_shot_unseen_cell,nasa_pcoe,B0006,42,3. H0_ecm + MLP (SysID + Residual),0.4374393973807449,2.6828597288972107,17.54892008901292,—
+zero_shot_unseen_cell,nasa_pcoe,B0006,42,4. Discovery Engine (ECM + Rules + Bounded Res),0.2104450202375805,2.107181185887783,8.483479451617297,promoted -> H2_sei_degradation

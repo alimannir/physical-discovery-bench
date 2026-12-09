@@ -1,0 +1,30 @@
+test,mechanism,baseline,noise_scale,seed,discovery_rmse,compute_s,status_flag
+test1_unknown_trick,elastic_tether,1. Fixed Simulator (H0),1.0,42,2.214737951525862,0.02614479197654873,—
+test1_unknown_trick,elastic_tether,2. Random Pokes + Neural Residual,1.0,42,0.5868972870984118,0.7069072910235263,—
+test1_unknown_trick,elastic_tether,3. Active Pokes + Neural Residual,1.0,42,0.3784046405529484,1.2225058329640888,—
+test1_unknown_trick,elastic_tether,4. AI Scientist (Mechanism Discovery),1.0,42,1.7463912307082434,23.424319292011205,promoted -> H2_uneven_friction
+test3_compound_physics,compound_mass_friction,1. Fixed Simulator (H0),1.0,42,0.8257353571778309,0.02508966700406745,—
+test3_compound_physics,compound_mass_friction,2. Random Pokes + Neural Residual,1.0,42,0.5063809852559652,0.1622640839777887,—
+test3_compound_physics,compound_mass_friction,3. Active Pokes + Neural Residual,1.0,42,0.44687831381587273,1.1761443330324255,—
+test3_compound_physics,compound_mass_friction,4. AI Scientist (Mechanism Discovery),1.0,42,0.4396397014190299,23.41659958398668,promoted -> H1_off_center_mass + H2_uneven_friction + bounded_residual
+test2_heavy_noise,off_center_mass,4. AI Scientist (Mechanism Discovery),1.0,5-seed-mean,0.566474386989251,0.0,recovery=0/5 trans2=0.2066±0.0000
+test2_heavy_noise,off_center_mass,4. AI Scientist (Mechanism Discovery),2.0,5-seed-mean,0.566474386989251,0.0,recovery=0/5 trans2=0.2066±0.0000
+test2_heavy_noise,off_center_mass,4. AI Scientist (Mechanism Discovery),3.0,5-seed-mean,0.566474386989251,0.0,recovery=0/5 trans2=0.2066±0.0000
+test2_heavy_noise,uneven_friction,4. AI Scientist (Mechanism Discovery),1.0,5-seed-mean,0.32212313140562193,0.0,recovery=5/5 trans2=0.0436±0.0200
+test2_heavy_noise,uneven_friction,4. AI Scientist (Mechanism Discovery),2.0,5-seed-mean,0.319791262051084,0.0,recovery=5/5 trans2=0.0436±0.0200
+test2_heavy_noise,uneven_friction,4. AI Scientist (Mechanism Discovery),3.0,5-seed-mean,0.35469397245932943,0.0,recovery=5/5 trans2=0.0436±0.0200
+test2_heavy_noise,internal_pendulum,4. AI Scientist (Mechanism Discovery),1.0,5-seed-mean,0.5734109121615045,0.0,recovery=0/5 trans2=0.3512±0.0000
+test2_heavy_noise,internal_pendulum,4. AI Scientist (Mechanism Discovery),2.0,5-seed-mean,0.5605230586682628,0.0,recovery=0/5 trans2=0.3512±0.0000
+test2_heavy_noise,internal_pendulum,4. AI Scientist (Mechanism Discovery),3.0,5-seed-mean,0.5605230586682628,0.0,recovery=0/5 trans2=0.3546±0.0069
+test4_slosh_budget,internal_pendulum,1. Fixed Simulator (H0),1.0,3-seed-k0,0.3041213693210188,0.0,k=0 std=0.0000
+test4_slosh_budget,internal_pendulum,1. Fixed Simulator (H0),1.0,3-seed-k2,0.3041213693210188,0.0,k=2 std=0.0000
+test4_slosh_budget,internal_pendulum,1. Fixed Simulator (H0),1.0,3-seed-k4,0.3041213693210188,0.0,k=4 std=0.0000
+test4_slosh_budget,internal_pendulum,1. Fixed Simulator (H0),1.0,3-seed-k6,0.3041213693210188,0.0,k=6 std=0.0000
+test4_slosh_budget,internal_pendulum,3. Active Pokes + Neural Residual,1.0,3-seed-k0,0.2621797020350347,0.0,k=0 std=0.0064
+test4_slosh_budget,internal_pendulum,3. Active Pokes + Neural Residual,1.0,3-seed-k2,0.25902061594600356,0.0,k=2 std=0.0070
+test4_slosh_budget,internal_pendulum,3. Active Pokes + Neural Residual,1.0,3-seed-k4,0.23326451783110888,0.0,k=4 std=0.0031
+test4_slosh_budget,internal_pendulum,3. Active Pokes + Neural Residual,1.0,3-seed-k6,0.22737825961910688,0.0,k=6 std=0.0016
+test4_slosh_budget,internal_pendulum,4. AI Scientist (Mechanism Discovery),1.0,3-seed-k0,0.3041213693210188,0.0,k=0 std=0.0000
+test4_slosh_budget,internal_pendulum,4. AI Scientist (Mechanism Discovery),1.0,3-seed-k2,0.3511840907564032,0.0,k=2 std=0.0000
+test4_slosh_budget,internal_pendulum,4. AI Scientist (Mechanism Discovery),1.0,3-seed-k4,0.4650176175464562,0.0,k=4 std=0.0000
+test4_slosh_budget,internal_pendulum,4. AI Scientist (Mechanism Discovery),1.0,3-seed-k6,0.5208796868928443,0.0,k=6 std=0.0000
